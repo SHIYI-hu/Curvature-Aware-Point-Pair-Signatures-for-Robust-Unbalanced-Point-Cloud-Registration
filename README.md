@@ -1,2 +1,2 @@
 # Curvature-Aware-Point-Pair-Signatures-for-Robust-Unbalanced-Point-Cloud-Registration
-The open-source release of the source code and database is scheduled for 27 October 2025.
+This open-source project will be continuously updated and actively maintained.
